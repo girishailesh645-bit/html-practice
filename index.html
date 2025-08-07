@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Practice</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .form-container {
+            border: 2px solid #333;
+            border-radius: 10px;
+            padding: 30px;
+            background-color: #ffffff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        .form-container label {
+            font-weight: bold;
+        }
+
+        .form-container input,
+        .form-container select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>B.B.I.T PUBLIC SCHOOL</h2>
+
+        <label for="name">NAME:</label>
+        <input type="text" id="name">
+
+        <label for="age">AGE:</label>
+        <input type="number" id="age">
+
+        <label for="gender">GENDER:</label>
+        <select id="gender">
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <label for="class">CLASS:</label>
+        <select id="class">
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+
+        <label for="phone">PHONE NUMBER:</label>
+        <input type="number" id="phone">
+    </div>
+
+</body>
+</html>
